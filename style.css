@@ -1,5 +1,37 @@
 body {
     height: 100%;
+    font-family: sans-serif;
 }
 
-/* YOUR CSS CODE GOES HERE */
+.layout {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.point {
+    cursor: pointer;
+    pointer-events: all; /* clickable inside the shape, not just on the outline */
+}
+
+.point.selected {
+    fill: gold;
+    stroke: black;
+    stroke-width: 2;
+}
+
+#details {
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+#details th, #details td {
+    background: #e8eef7;
+    border: 2px solid white;
+    padding: 6px 10px;
+}
+
+#details th {
+    text-align: right;
+    font-weight: normal;
+}
